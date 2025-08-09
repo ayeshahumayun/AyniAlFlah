@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayni Al-Falah Innovative Tech - Transforming Businesses through Innovative Technology</title>
+    <meta name="description" content="Ayni Al-Falah Innovative Tech provides cutting-edge software development, web development, mobile app development, AI/ML solutions, and cybersecurity services.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <style>
+        /* Additional styles for enhanced homepage */
+        .hero {
+            position: relative;
+            overflow: hidden;
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('images/hero-bg.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .hero-video-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: -1;
+        }
+        
+        .hero-video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            transform: translateX(-50%) translateY(-50%);
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.8) 0%, rgba(37, 99, 235, 0.8) 100%);
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            text-align: center;
+        }
+        
+        .company-name-container {
+            margin-bottom: 3rem;
+        }
+        
+        .company-name {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 900;
+            font-size: 7rem;
+            line-height: 1.1;
+            background: linear-gradient(to right, #ffffff, #64b5f6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+            animation: fadeInDown 1.5s ease-out;
+        }
+        
+        .company-name::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(to right, #ffffff, #64b5f6);
+            border-radius: 2px;
+        }
+        
+        .company-tagline {
+            font-size: 2.4rem;
+            color: #ffffff;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            animation: fadeIn 1.5s ease-out 0.5s both;
+        }
+        
+        /* Floating Shapes Animation */
+        .floating-shapes {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 0;
+        }
+        
+        .shape {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+            animation: floatAnimation 15s infinite linear;
+        }
+        
+        .shape:nth-child(1) {
+            width: 80px;
+            height: 80px;
+            top: 10%;
+            left: 10%;
+            animation-duration: 20s;
+        }
+        
+        .shape:nth-child(2) {
+            width: 120px;
+            height: 120px;
+            top: 20%;
+            left: 80%;
+            animation-duration: 25s;
+            animation-delay: 2s;
+        }
+        
+        .shape:nth-child(3) {
+            width: 60px;
+            height: 60px;
+            top: 60%;
+            left: 20%;
+            animation-duration: 18s;
+            animation-delay: 1s;
+        }
+        
+        .shape:nth-child(4) {
+            width: 100px;
+            height: 100px;
+            top: 70%;
+            left: 70%;
+            animation-duration: 22s;
+            animation-delay: 3s;
+        }
+        
+        .shape:nth-child(5) {
+            width: 50px;
+            height: 50px;
+            top: 40%;
+            left: 50%;
+            animation-duration: 15s;
+        }
+        
+        @keyframes floatAnimation {
+            0% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+            25% {
+                transform: translate(100px, 50px) rotate(90deg);
+            }
+            50% {
+                transform: translate(50px, 100px) rotate(180deg);
+            }
+            75% {
+                transform: translate(-50px, 50px) rotate(270deg);
+            }
+            100% {
+                transform: translate(0, 0) rotate(360deg);
+            }
+        }
+        
+        /* Enhanced Stats Section */
+        .stats-section {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            padding: 8rem 0;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .stats-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('images/tech-pattern.png');
+            background-size: cover;
+            opacity: 0.1;
+            z-index: 0;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 4rem;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease;
+        }
+        
+        .stat-item:hover {
+            transform: translateY(-10px);
+        }
+        
+        .stat-icon {
+            font-size: 4rem;
+            margin-bottom: 2rem;
+            color: #60a5fa;
+        }
+        
+        .stat-number {
+            font-size: 4.8rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #ffffff, #93c5fd);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .stat-text {
+            font-size: 1.8rem;
+            opacity: 0.8;
+        }
+        
+        /* Partners Section */
+        .partners-section {
+            padding: 8rem 0;
+            background-color: #f8fafc;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .partners-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('images/dot-pattern.png');
+            background-size: cover;
+            opacity: 0.05;
+            z-index: 0;
+        }
+        
+        .partners-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 4rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .partner-item {
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .partner-item:hover {
+            transform: scale(1.1);
+        }
+        
+        .partner-logo {
+            max-width: 150px;
+            max-height: 80px;
+            margin: 0 auto;
+            filter: grayscale(100%);
+            opacity: 0.7;
+            transition: all 0.3s ease;
+        }
+        
+        .partner-item:hover .partner-logo {
+            filter: grayscale(0%);
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">Ayni <span>Al-Falah</span></a>
+                
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="services.html" class="nav-link">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="products.html" class="nav-link">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="portfolio.html" class="nav-link">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="blog.html" class="nav-link">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link account-link">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link logout-link" style="display: none;">Logout</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="cart.html" class="nav-link cart-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+                
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Video Background -->
+        <div class="hero-video-container">
+            <video class="hero-video" autoplay loop muted>
+                <source src="videos/tech-background.mp4" type="video/mp4">
+            </video>
+        </div>
+        
+        <!-- Hero Overlay -->
+        <div class="hero-overlay"></div>
+        
+        <!-- Floating Shapes -->
+        <div class="floating-shapes">
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="company-name-container">
+                <h1 class="company-name">AYNI AL-FALAH</h1>
+                <p class="company-tagline">INNOVATIVE TECH</p>
+            </div>
+            <p class="hero-subtitle">Transforming Businesses through Cutting-Edge Technology Solutions</p>
+            <div class="hero-buttons">
+                <a href="services.html" class="btn btn-primary btn-lg">Our Services</a>
+                <a href="contact.html" class="btn btn-outline btn-lg" style="color: white; border-color: white;">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">We provide comprehensive technology solutions to help your business thrive in the digital era.</p>
+            
+            <div class="services-grid">
+                <div class="service-card animate__animated animate__fadeInUp">
+                    <div class="service-img">
+                        <img src="images/service-software.jpg" alt="Software Development">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="service-title">Software Development</h3>
+                        <p class="service-text">Custom software solutions tailored to your specific business needs, built with the latest technologies and best practices.</p>
+                        <a href="services.html#software" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="service-card animate__animated animate__fadeInUp animate__delay-1s">
+                    <div class="service-img">
+                        <img src="images/service-web.jpg" alt="Web Development">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3 class="service-title">Web Development</h3>
+                        <p class="service-text">Responsive, user-friendly websites and web applications that deliver exceptional user experiences and drive business growth.</p>
+                        <a href="services.html#web" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="service-card animate__animated animate__fadeInUp animate__delay-2s">
+                    <div class="service-img">
+                        <img src="images/service-mobile.jpg" alt="Mobile App Development">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3 class="service-title">Mobile App Development</h3>
+                        <p class="service-text">Native and cross-platform mobile applications that engage users and extend your business reach across iOS and Android platforms.</p>
+                        <a href="services.html#mobile" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="service-card animate__animated animate__fadeInUp animate__delay-3s">
+                    <div class="service-img">
+                        <img src="images/service-ai.jpg" alt="AI/ML Solutions">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="service-title">AI/ML Solutions</h3>
+                        <p class="service-text">Harness the power of artificial intelligence and machine learning to gain insights, automate processes, and make data-driven decisions.</p>
+                        <a href="services.html#ai" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="service-card animate__animated animate__fadeInUp animate__delay-4s">
+                    <div class="service-img">
+                        <img src="images/service-security.jpg" alt="Cybersecurity">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="service-title">Cybersecurity</h3>
+                        <p class="service-text">Comprehensive security solutions to protect your business from threats, ensure data privacy, and maintain regulatory compliance.</p>
+                        <a href="services.html#security" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stats-bg"></div>
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3 class="stat-number" data-count="250">0</h3>
+                    <p class="stat-text">Projects Completed</p>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="stat-number" data-count="120">0</h3>
+                    <p class="stat-text">Happy Clients</p>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <h3 class="stat-number" data-count="15">0</h3>
+                    <p class="stat-text">Years Experience</p>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="stat-number" data-count="30">0</h3>
+                    <p class="stat-text">Awards Won</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <p class="section-subtitle">Explore our range of innovative software products designed to enhance your business operations.</p>
+            
+            <div class="products-header">
+                <div class="products-filter">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="management">Management</button>
+                    <button class="filter-btn" data-filter="security">Security</button>
+                    <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+                </div>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card animate__animated animate__fadeInUp" data-category="management">
+                    <span class="product-badge">Popular</span>
+                    <div class="product-img">
+                        <img src="images/product-taskmaster.jpg" alt="TaskMaster">
+                    </div>
+                    <div class="product-content">
+                        <span class="product-category">Project Management</span>
+                        <h3 class="product-title">TaskMaster</h3>
+                        <p class="product-text">Comprehensive project management tool with task tracking, team collaboration, and reporting features.</p>
+                        <div class="product-meta">
+                            <span class="product-price">$29<small>/month</small></span>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">(48)</span>
+                            </div>
+                        </div>
+                        <div class="product-actions">
+                            <a href="products.html#taskmaster" class="product-btn btn-details">Details</a>
+                            <a href="#" class="product-btn btn-cart add-to-cart" data-id="1" data-name="TaskMaster" data-price="29" data-image="images/product-taskmaster.jpg">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card animate__animated animate__fadeInUp animate__delay-1s" data-category="management">
+                    <div class="product-img">
+                        <img src="images/product-customerpro.jpg" alt="CustomerPro">
+                    </div>
+                    <div class="product-content">
+                        <span class="product-category">CRM Software</span>
+                        <h3 class="product-title">CustomerPro</h3>
+                        <p class="product-text">Customer relationship management software to streamline sales, marketing, and customer service processes.</p>
+                        <div class="product-meta">
+                            <span class="product-price">$49<small>/month</small></span>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(36)</span>
+                            </div>
+                        </div>
+                        <div class="product-actions">
+                            <a href="products.html#customerpro" class="product-btn btn-details">Details</a>
+                            <a href="#" class="product-btn btn-cart add-to-cart" data-id="2" data-name="CustomerPro" data-price="49" data-image="images/product-customerpro.jpg">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card animate__animated animate__fadeInUp animate__delay-2s" data-category="ecommerce">
+                    <span class="product-badge">Best Seller</span>
+                    <div class="product-img">
+                        <img src="images/product-shopsphere.jpg" alt="ShopSphere">
+                    </div>
+                    <div class="product-content">
+                        <span class="product-category">E-commerce Platform</span>
+                        <h3 class="product-title">ShopSphere</h3>
+                        <p class="product-text">Complete e-commerce solution with product management, payment processing, and customer analytics.</p>
+                        <div class="product-meta">
+                            <span class="product-price">$99<small>/month</small></span>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(72)</span>
+                            </div>
+                        </div>
+                        <div class="product-actions">
+                            <a href="products.html#shopsphere" class="product-btn btn-details">Details</a>
+                            <a href="#" class="product-btn btn-cart add-to-cart" data-id="3" data-name="ShopSphere" data-price="99" data-image="images/product-shopsphere.jpg">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card animate__animated animate__fadeInUp animate__delay-3s" data-category="security">
+                    <div class="product-img">
+                        <img src="images/product-codeguard.jpg" alt="CodeGuard">
+                    </div>
+                    <div class="product-content">
+                        <span class="product-category">Development Tool</span>
+                        <h3 class="product-title">CodeGuard</h3>
+                        <p class="product-text">Advanced code review tool that identifies security vulnerabilities and code quality issues.</p>
+                        <div class="product-meta">
+                            <span class="product-price">$9.99<small>/one-time</small></span>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(54)</span>
+                            </div>
+                        </div>
+                        <div class="product-actions">
+                            <a href="products.html#codeguard" class="product-btn btn-details">Details</a>
+                            <a href="#" class="product-btn btn-cart add-to-cart" data-id="4" data-name="CodeGuard" data-price="9.99" data-image="images/product-codeguard.jpg">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card animate__animated animate__fadeInUp animate__delay-4s" data-category="security">
+                    <div class="product-img">
+                        <img src="images/product-secureshield.jpg" alt="SecureShield">
+                    </div>
+                    <div class="product-content">
+                        <span class="product-category">Cybersecurity</span>
+                        <h3 class="product-title">SecureShield</h3>
+                        <p class="product-text">Comprehensive cybersecurity solution that protects your business from various digital threats.</p>
+                        <div class="product-meta">
+                            <span class="product-price">$199<small>/one-time</small></span>
+                            <div class="product-rating">
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">(42)</span>
+                            </div>
+                        </div>
+                        <div class="product-actions">
+                            <a href="products.html#secureshield" class="product-btn btn-details">Details</a>
+                            <a href="#" class="product-btn btn-cart add-to-cart" data-id="5" data-name="SecureShield" data-price="199" data-image="images/product-secureshield.jpg">Add to Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="products.html" class="btn btn-primary">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section" id="portfolio" style="background-color: #f8fafc;">
+        <div class="container">
+            <h2 class="section-title">Our Portfolio</h2>
+            <p class="section-subtitle">Explore our recent projects and see how we've helped businesses achieve their goals.</p>
+            
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="mobile">Mobile Apps</button>
+                <button class="filter-btn" data-filter="software">Software</button>
+                <button class="filter-btn" data-filter="ai">AI/ML</button>
+            </div>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item animate__animated animate__fadeInUp" data-category="web">
+                    <img src="images/portfolio-1.jpg" alt="E-commerce Website" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Web Development</span>
+                        <h3 class="portfolio-title">E-commerce Platform</h3>
+                        <a href="portfolio.html#ecommerce" class="portfolio-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item animate__animated animate__fadeInUp animate__delay-1s" data-category="mobile">
+                    <img src="images/portfolio-2.jpg" alt="Fitness App" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Mobile App</span>
+                        <h3 class="portfolio-title">Fitness Tracker</h3>
+                        <a href="portfolio.html#fitness" class="portfolio-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item animate__animated animate__fadeInUp animate__delay-2s" data-category="software">
+                    <img src="images/portfolio-3.jpg" alt="CRM System" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Software</span>
+                        <h3 class="portfolio-title">CRM System</h3>
+                        <a href="portfolio.html#crm" class="portfolio-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item animate__animated animate__fadeInUp animate__delay-3s" data-category="ai">
+                    <img src="images/portfolio-4.jpg" alt="AI Chatbot" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">AI/ML</span>
+                        <h3 class="portfolio-title">Customer Service AI</h3>
+                        <a href="portfolio.html#ai-chatbot" class="portfolio-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item animate__animated animate__fadeInUp animate__delay-4s" data-category="web">
+                    <img src="images/portfolio-5.jpg" alt="Educational Platform" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Web Development</span>
+                        <h3 class="portfolio-title">Educational Platform</h3>
+                        <a href="portfolio.html#education" class="portfolio-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item animate__animated animate__fadeInUp animate__delay-5s" data-category="mobile">
+                    <img src="images/portfolio-6.jpg" alt="Food Delivery App" class="portfolio-img">
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-category">Mobile App</span>
+                        <h3 class="portfolio-title">Food Delivery Service</h3>
+                        <a href="portfolio.html#food-delivery" class="portfolio-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="portfolio.html" class="btn btn-primary">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners-section">
+        <div class="partners-bg"></div>
+        <div class="container">
+            <h2 class="section-title">Our Partners</h2>
+            <p class="section-subtitle">We collaborate with leading companies to deliver exceptional technology solutions.</p>
+            
+            <div class="partners-grid">
+                <div class="partner-item">
+                    <img src="images/partner-1.png" alt="Partner 1" class="partner-logo">
+                </div>
+                <div class="partner-item">
+                    <img src="images/partner-2.png" alt="Partner 2" class="partner-logo">
+                </div>
+                <div class="partner-item">
+                    <img src="images/partner-3.png" alt="Partner 3" class="partner-logo">
+                </div>
+                <div class="partner-item">
+                    <img src="images/partner-4.png" alt="Partner 4" class="partner-logo">
+                </div>
+                <div class="partner-item">
+                    <img src="images/partner-5.png" alt="Partner 5" class="partner-logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <p class="section-subtitle">Hear from businesses that have experienced the impact of our technology solutions.</p>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial animate__animated animate__fadeIn">
+                    <p class="testimonial-text">Ayni Al-Falah Innovative Tech transformed our business with their custom software solution. Their team was professional, responsive, and delivered exactly what we needed. The new system has significantly improved our efficiency and customer satisfaction.</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="images/testimonial-1.jpg" alt="John Smith">
+                        </div>
+                        <h4 class="author-name">John Smith</h4>
+                        <p class="author-position">CEO, TechCorp</p>
+                    </div>
+                </div>
+                
+                <div class="testimonial-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="section" id="blog" style="background-color: #f8fafc;">
+        <div class="container">
+            <h2 class="section-title">Latest Blog Posts</h2>
+            <p class="section-subtitle">Stay updated with our latest insights, industry trends, and technology news.</p>
+            
+            <div class="blog-grid">
+                <div class="blog-card animate__animated animate__fadeInUp">
+                    <div class="blog-img">
+                        <img src="images/blog-1.jpg" alt="AI in Business">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> May 15, 2025</span>
+                            <span><i class="far fa-user"></i> Admin</span>
+                        </div>
+                        <h3 class="blog-title">How AI is Transforming Business Operations</h3>
+                        <p class="blog-text">Explore how artificial intelligence is revolutionizing business processes and creating new opportunities for growth and efficiency.</p>
+                        <a href="blog.html" class="btn btn-outline">Read More</a>
+                    </div>
+                </div>
+                
+                <div class="blog-card animate__animated animate__fadeInUp animate__delay-1s">
+                    <div class="blog-img">
+                        <img src="images/blog-2.jpg" alt="Cybersecurity Tips">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> May 10, 2025</span>
+                            <span><i class="far fa-user"></i> Admin</span>
+                        </div>
+                        <h3 class="blog-title">Essential Cybersecurity Tips for Small Businesses</h3>
+                        <p class="blog-text">Learn practical strategies to protect your small business from cyber threats and ensure data security in an increasingly digital world.</p>
+                        <a href="blog.html" class="btn btn-outline">Read More</a>
+                    </div>
+                </div>
+                
+                <div class="blog-card animate__animated animate__fadeInUp animate__delay-2s">
+                    <div class="blog-img">
+                        <img src="images/blog-3.jpg" alt="Mobile App Development">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> May 5, 2025</span>
+                            <span><i class="far fa-user"></i> Admin</span>
+                        </div>
+                        <h3 class="blog-title">The Future of Mobile App Development</h3>
+                        <p class="blog-text">Discover emerging trends and technologies that are shaping the future of mobile application development and user experiences.</p>
+                        <a href="blog.html" class="btn btn-outline">Read More</a>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="blog.html" class="btn btn-primary">View All Posts</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-bg"></div>
+        <!-- Floating Shapes -->
+        <div class="cta-shapes">
+            <div class="cta-shape" style="width: 60px; height: 60px; left: 5%; top: 20%; animation: float 20s infinite linear;"></div>
+            <div class="cta-shape" style="width: 80px; height: 80px; left: 25%; top: 60%; animation: float 25s infinite linear;"></div>
+            <div class="cta-shape" style="width: 40px; height: 40px; left: 50%; top: 30%; animation: float 15s infinite linear;"></div>
+            <div class="cta-shape" style="width: 70px; height: 70px; left: 70%; top: 50%; animation: float 22s infinite linear;"></div>
+            <div class="cta-shape" style="width: 50px; height: 50px; left: 85%; top: 15%; animation: float 18s infinite linear;"></div>
+        </div>
+        
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="section-title" style="color: white;">Ready to Transform Your Business?</h2>
+                <p style="max-width: 800px; margin: 0 auto 4rem; font-size: 1.8rem;">Let's work together to create innovative solutions that drive growth and success for your business.</p>
+                <a href="contact.html" class="btn btn-accent">Get Started Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="footer-logo">Ayni <span>Al-Falah</span></a>
+                    <p class="footer-text">Transforming Businesses through Innovative Technology. We provide cutting-edge solutions to help your business thrive in the digital era.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/AyniAlFalahInnovativeTech" class="social-link" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://instagram.com/AyniAlFalahInnovativeTech" class="social-link" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://linkedin.com/company/ayni-al-falah-innovative-tech" class="social-link" target="_blank">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://twitter.com/AyniAlFalahTech" class="social-link" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="footer-title">Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="services.html#software">Software Development</a></li>
+                        <li><a href="services.html#web">Web Development</a></li>
+                        <li><a href="services.html#mobile">Mobile App Development</a></li>
+                        <li><a href="services.html#ai">AI/ML Solutions</a></li>
+                        <li><a href="services.html#security">Cybersecurity</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="footer-title">Contact Us</h3>
+                    <ul class="footer-links">
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:ayni.alflah.innovative.tech@gmail.com">ayni.alflah.innovative.tech@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Ayni Al-Falah Innovative Tech. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+    
+    <!-- Additional Scripts for Enhanced Homepage -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate stats numbers
+            const statNumbers = document.querySelectorAll('.stat-number');
+            
+            const animateStats = () => {
+                statNumbers.forEach(stat => {
+                    const target = parseInt(stat.getAttribute('data-count'));
+                    const duration = 2000; // 2 seconds
+                    const step = target / (duration / 16); // 60fps
+                    let current = 0;
+                    
+                    const updateStat = () => {
+                        current += step;
+                        if (current < target) {
+                            stat.textContent = Math.floor(current);
+                            requestAnimationFrame(updateStat);
+                        } else {
+                            stat.textContent = target;
+                        }
+                    };
+                    
+                    updateStat();
+                });
+            };
+            
+            // Check if element is in viewport
+            const isInViewport = (element) => {
+                const rect = element.getBoundingClientRect();
+                return (
+                    rect.top >= 0 &&
+                    rect.left >= 0 &&
+                    rect.bottom <= (window.innerHeight || document.documentElement.clientHeight) &&
+                    rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+                );
+            };
+            
+            // Animate stats when they come into view
+            const handleScroll = () => {
+                if (statNumbers.length > 0 && isInViewport(statNumbers[0])) {
+                    animateStats();
+                    window.removeEventListener('scroll', handleScroll);
+                }
+            };
+            
+            window.addEventListener('scroll', handleScroll);
+            handleScroll(); // Check on initial load
+            
+            // Add active class to nav link on scroll
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            window.addEventListener('scroll', () => {
+                let current = '';
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    
+                    if (window.pageYOffset >= sectionTop - 200) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
